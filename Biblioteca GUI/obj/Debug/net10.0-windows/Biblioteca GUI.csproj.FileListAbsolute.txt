@@ -1,0 +1,18 @@
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\bin\Debug\net10.0-windows\Biblioteca GUI.exe
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\bin\Debug\net10.0-windows\Biblioteca GUI.deps.json
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\bin\Debug\net10.0-windows\Biblioteca GUI.runtimeconfig.json
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\bin\Debug\net10.0-windows\Biblioteca GUI.dll
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\bin\Debug\net10.0-windows\Biblioteca GUI.pdb
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca_GUI.Form1.resources
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca GUI.csproj.GenerateResource.cache
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca GUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca GUI.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca GUI.AssemblyInfo.cs
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca GUI.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca GUI.dll
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\refint\Biblioteca GUI.dll
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca GUI.pdb
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca GUI.genruntimeconfig.cache
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\ref\Biblioteca GUI.dll
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca_GUI.FormEdicionLibros.resources
+C:\Users\User\source\repos\Biblioteca GUI\Biblioteca GUI\obj\Debug\net10.0-windows\Biblioteca_GUI.FormGestionLibros.resources
