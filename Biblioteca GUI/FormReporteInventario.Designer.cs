@@ -39,7 +39,7 @@
             lblTitulo.Name = "lblTitulo";
             lblTitulo.Size = new Size(880, 45);
             lblTitulo.TabIndex = 11;
-            lblTitulo.Text = "?? Reporte de Inventario";
+            lblTitulo.Text = "Reporte de Inventario";
             lblTitulo.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblFiltroCategoria

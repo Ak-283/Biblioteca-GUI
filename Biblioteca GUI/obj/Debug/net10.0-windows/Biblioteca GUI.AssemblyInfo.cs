@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Biblioteca GUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e9959807911fdcb97d2273cbfa6e5b3a4fe747e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Biblioteca GUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Biblioteca GUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
